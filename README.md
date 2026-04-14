@@ -1,4 +1,12 @@
-## Hi there 👋
+## hola 👋
+hola me llamo Thiago Alejo Zangaro tengo 15 años naci el 13 de octubre de 2010 voy al impa y mi curso es 4 3 avionica pero deseo cambiarme a 4 1
+## Cosas que me gustan hacer
+1. jugar al futbol
+2. jugar a la play 
+
+4. mirar series y pelis 
+5. juntarme con amigos 
+![alt text](image-1.png)
 
 <!--
 **thiagozangaro/thiagozangaro** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
